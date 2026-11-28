@@ -1,0 +1,10 @@
+[console_scripts]
+channel_node = simple_py_pkg.channel_node:main
+counter_node = simple_py_pkg.counter_node:main
+first_test_node = simple_py_pkg.first_test_node:main
+py_node = simple_py_pkg.simple_py_node:main
+remote_controller_node = simple_py_pkg.remote_controller:main
+television_node = simple_py_pkg.television:main
+test_channel_node = simple_py_pkg.test_channel:main
+test_controller_node = simple_py_pkg.test_controller:main
+

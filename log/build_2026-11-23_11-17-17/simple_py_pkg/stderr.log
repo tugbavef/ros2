@@ -1,0 +1,5 @@
+  File "/home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg/template_node.py", line 17
+    main()  sss
+            ^^^
+SyntaxError: invalid syntax
+

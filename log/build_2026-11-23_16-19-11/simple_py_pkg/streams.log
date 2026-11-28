@@ -1,0 +1,39 @@
+[0.556s] Invoking command in '/home/tuba/ros2_ws/build/simple_py_pkg': PYTHONPATH=/home/tuba/ros2_ws/build/simple_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tuba/ros2_ws/build/simple_py_pkg/build
+[0.799s] running develop
+[0.934s] Removing /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple-py-pkg.egg-link (link to .)
+[0.959s] Invoked command in '/home/tuba/ros2_ws/build/simple_py_pkg' returned '0': PYTHONPATH=/home/tuba/ros2_ws/build/simple_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tuba/ros2_ws/build/simple_py_pkg/build
+[0.961s] Invoking command in '/home/tuba/ros2_ws/src/simple_py_pkg': PYTHONPATH=/home/tuba/ros2_ws/build/simple_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_py_pkg build --build-base /home/tuba/ros2_ws/build/simple_py_pkg/build install --record /home/tuba/ros2_ws/build/simple_py_pkg/install.log --install-scripts $base/lib/simple_py_pkg --single-version-externally-managed install_data --force
+[1.191s] running egg_info
+[1.192s] writing ../../build/simple_py_pkg/simple_py_pkg.egg-info/PKG-INFO
+[1.192s] writing dependency_links to ../../build/simple_py_pkg/simple_py_pkg.egg-info/dependency_links.txt
+[1.192s] writing entry points to ../../build/simple_py_pkg/simple_py_pkg.egg-info/entry_points.txt
+[1.192s] writing requirements to ../../build/simple_py_pkg/simple_py_pkg.egg-info/requires.txt
+[1.192s] writing top-level names to ../../build/simple_py_pkg/simple_py_pkg.egg-info/top_level.txt
+[1.194s] reading manifest file '../../build/simple_py_pkg/simple_py_pkg.egg-info/SOURCES.txt'
+[1.195s] writing manifest file '../../build/simple_py_pkg/simple_py_pkg.egg-info/SOURCES.txt'
+[1.195s] running build
+[1.195s] running build_py
+[1.195s] copying simple_py_pkg/first_test_node.py -> /home/tuba/ros2_ws/build/simple_py_pkg/build/lib/simple_py_pkg
+[1.195s] running install
+[1.196s] running install_lib
+[1.196s] creating /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg
+[1.196s] copying /home/tuba/ros2_ws/build/simple_py_pkg/build/lib/simple_py_pkg/__init__.py -> /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg
+[1.197s] copying /home/tuba/ros2_ws/build/simple_py_pkg/build/lib/simple_py_pkg/counter_node.py -> /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg
+[1.197s] copying /home/tuba/ros2_ws/build/simple_py_pkg/build/lib/simple_py_pkg/template_node.py -> /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg
+[1.197s] copying /home/tuba/ros2_ws/build/simple_py_pkg/build/lib/simple_py_pkg/first_test_node.py -> /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg
+[1.197s] copying /home/tuba/ros2_ws/build/simple_py_pkg/build/lib/simple_py_pkg/simple_py_node.py -> /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg
+[1.197s] byte-compiling /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg/__init__.py to __init__.cpython-310.pyc
+[1.197s] byte-compiling /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg/counter_node.py to counter_node.cpython-310.pyc
+[1.198s] byte-compiling /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg/template_node.py to template_node.cpython-310.pyc
+[1.198s] byte-compiling /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg/first_test_node.py to first_test_node.cpython-310.pyc
+[1.198s] byte-compiling /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg/simple_py_node.py to simple_py_node.cpython-310.pyc
+[1.198s] running install_data
+[1.198s] copying resource/simple_py_pkg -> /home/tuba/ros2_ws/install/simple_py_pkg/share/ament_index/resource_index/packages
+[1.198s] copying package.xml -> /home/tuba/ros2_ws/install/simple_py_pkg/share/simple_py_pkg
+[1.199s] running install_egg_info
+[1.201s] Copying ../../build/simple_py_pkg/simple_py_pkg.egg-info to /home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages/simple_py_pkg-0.0.0-py3.10.egg-info
+[1.202s] running install_scripts
+[1.222s] Installing counter_node script to /home/tuba/ros2_ws/install/simple_py_pkg/lib/simple_py_pkg
+[1.222s] Installing py_node script to /home/tuba/ros2_ws/install/simple_py_pkg/lib/simple_py_pkg
+[1.222s] writing list of installed files to '/home/tuba/ros2_ws/build/simple_py_pkg/install.log'
+[1.245s] Invoked command in '/home/tuba/ros2_ws/src/simple_py_pkg' returned '0': PYTHONPATH=/home/tuba/ros2_ws/build/simple_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tuba/ros2_ws/install/simple_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_py_pkg build --build-base /home/tuba/ros2_ws/build/simple_py_pkg/build install --record /home/tuba/ros2_ws/build/simple_py_pkg/install.log --install-scripts $base/lib/simple_py_pkg --single-version-externally-managed install_data --force
